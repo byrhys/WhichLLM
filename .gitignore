@@ -1,0 +1,16 @@
+.env
+.env.*
+.venv/
+node_modules/
+dist/
+.astro/
+__pycache__/
+*.pyc
+*.sqlite3*
+bank.bin
+/server/site
+*.log
+.DS_Store
+
+# Keep the separately maintained website out of the server release.
+/web/
